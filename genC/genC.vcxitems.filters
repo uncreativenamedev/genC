@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Documentation">
+      <UniqueIdentifier>{57a4a089-6482-4807-96dc-4041cf1333d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header">
+      <UniqueIdentifier>{b7a9cef8-e2ef-4400-970f-ac81cbdb0eab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\General">
+      <UniqueIdentifier>{b803c40a-799d-4622-9b79-9ffc332a0d9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\Helper">
+      <UniqueIdentifier>{c5995aab-6b9e-4ac5-8f16-4164327c93cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\Implementation">
+      <UniqueIdentifier>{fab68985-6c8f-4072-96dc-188440b066f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\Interface">
+      <UniqueIdentifier>{aef631b4-bcfe-41e3-8282-9949240fa9cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header\Struct">
+      <UniqueIdentifier>{87cf8d9f-e024-437e-949e-698a1fceaca6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{c0cb632a-de66-4c92-a68e-a15ae5a2fb19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Helper">
+      <UniqueIdentifier>{71f69acf-cc39-4145-87b4-c57f3ffeb638}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Implementation">
+      <UniqueIdentifier>{9d0876af-5d59-443b-8787-0cabb19122a6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Interface">
+      <UniqueIdentifier>{5f2aef71-96c3-4ca6-9e1b-359ea8611b73}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="$(MSBuildThisFileDirectory)doc\g_documentation.txt">
+      <Filter>Documentation</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\gnrl\gg_universal.h">
+      <Filter>Header\General</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_fileIOWindows.h">
+      <Filter>Header\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\gnrl\gg_universalWindows.h">
+      <Filter>Header\General</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\gnrl\gg_universalLinux.h">
+      <Filter>Header\General</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\strc\gs_include.h">
+      <Filter>Header\Struct</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_fileIOLinux.h">
+      <Filter>Header\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_include.h">
+      <Filter>Header\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\impl\gm_include.h">
+      <Filter>Header\Implementation</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\intr\gn_include.h">
+      <Filter>Header\Interface</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

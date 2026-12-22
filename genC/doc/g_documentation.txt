@@ -1,0 +1,57 @@
+description: 
+files generic to every program.
+
+In order to include files specific to a program, a program must set both the path of genC and the path of <programName>
+in its inlude settings.
+
+
+files:
+genC/head/gnrl/gg_universal.h:
+contains includes and defines that are used by all programs.
+includes: 
+stdio.h, stdint.h, stdlib.h.
+included by: 
+<programName>/pgrm/head/gnrl/pg_select.h.
+
+genC/head/grnl/gg_universalWindows.h:
+contains includes and defines that are used by all Windows programs. Uses a preprocessor #if around its contents.
+includes:
+pgrm/head/gnrl/pg_select.h, windows.h.
+included by:
+<programName>/pgrm/head/grnl/pg_universal.h.
+
+genC/head/grnl/gg_universalLinux.h:
+contains includes and defines that are used by all Linux programs. Uses a preprocessor #if around its contents.
+includes:
+pgrm/head/gnrl/pg_select.h.
+included by:
+<programName>/pgrm/head/grnl/pg_universal.h.
+
+genC/head/strc/gs_include.h:
+includes all generic struct header files.
+includes:
+pgrm/head/gnrl/pg_universal.h.
+included by:
+<all program-specific struct header files>.
+
+genC/head/hlpr/gh_include.h:
+includes all generic helper function header files.
+includes: 
+pgrm/head/strc/ps_include.h, genC/head/hlpr/gh_fileIOWindows.h, genC/head/hlpr/gh_fileIOLinux.h
+included by:
+<all program-specific helper function header files>.
+
+
+genC/head/impl/gm_include.h:
+includes all generic implementation function header files.
+includes:
+pgrm/head/hlpr/ph_include.h.
+included by:
+<all program-specific implementation function header files>.
+
+genC/head/intr/gn_include.h:
+includes all generic interface function header files.
+includes:
+pgrm/head/impl/pm_include.h
+included by:
+<all program-specific interface function header files>.
