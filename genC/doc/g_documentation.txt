@@ -11,21 +11,21 @@ contains includes and defines that are used by all programs.
 includes: 
 stdio.h, stdint.h, stdlib.h.
 included by: 
-<programName>/pgrm/head/gnrl/pg_select.h.
+pgrm/head/gnrl/pg_select.h.
 
 genC/head/grnl/gg_universalWindows.h:
 contains includes and defines that are used by all Windows programs. Uses a preprocessor #if around its contents.
 includes:
 pgrm/head/gnrl/pg_select.h, windows.h.
 included by:
-<programName>/pgrm/head/grnl/pg_universal.h.
+pgrm/head/grnl/pg_universal.h.
 
 genC/head/grnl/gg_universalLinux.h:
 contains includes and defines that are used by all Linux programs. Uses a preprocessor #if around its contents.
 includes:
 pgrm/head/gnrl/pg_select.h.
 included by:
-<programName>/pgrm/head/grnl/pg_universal.h.
+pgrm/head/grnl/pg_universal.h.
 
 genC/head/strc/gs_include.h:
 includes all generic struct header files.
@@ -37,10 +37,16 @@ included by:
 genC/head/hlpr/gh_include.h:
 includes all generic helper function header files.
 includes: 
-pgrm/head/strc/ps_include.h, genC/head/hlpr/gh_fileIOWindows.h, genC/head/hlpr/gh_fileIOLinux.h
+pgrm/head/strc/ps_app.h, genC/head/hlpr/gh_readTGA.h.
 included by:
 <all program-specific helper function header files>.
 
+genC/head/hlpr/gh_readTGA.h:
+contains declarations of helper functions pertaining to reading TGA files.
+includes:
+pgrm/head/strc/ps_app.h.
+included by:
+genC/head/hlpr/gh_include.h, genC/src/hlpr/gh_readTGA.c.
 
 genC/head/impl/gm_include.h:
 includes all generic implementation function header files.
@@ -52,6 +58,35 @@ included by:
 genC/head/intr/gn_include.h:
 includes all generic interface function header files.
 includes:
-pgrm/head/impl/pm_include.h
+pgrm/head/impl/pm_include.h, genC/head/intr/gn_fileIOWindows.h, genC/head/intr/gn_fileIOLinux.h.
 included by:
 <all program-specific interface function header files>.
+
+genC/head/intr/gn_fileIOWindows.h:
+contains declarations of interface functions pertaining to the ghdv_FileIO struct, on Windows. Uses a preprocessor #if around its contents.
+includes:
+pgrm/head/impl/pm_include.h.
+included by:
+pgrm/head/incl/pn_include.h, genC/src/intr/gn_fileIOWindows.c.
+
+genC/head/intr/gn_fileIOLinux.h:
+contains declarations of interface functions pertaining to the ghdv_FileIO struct, on Linux. Uses a preprocessor #if around its contents.
+includes:
+pgrm/head/impl/pm_include.h.
+included by:
+pgrm/head/incl/pn_include.h, genC/src/intr/gn_fileIOLinux.c.
+
+genC/src/hlpr/gh_readTGA.c:
+contains definitions of helper functions pertaining to reading TGA files.
+includes:
+genC/head/hlpr/gh_readTGA.h.
+
+genC/src/intr/gn_fileIOWindows.c:
+contains definitions of interface functions pertaining to the ghdv_fileIO struct, on Windows. Uses a preprocessor #if around its contents.
+includes:
+genC/head/intr/gn_fileIOWindows.h.
+
+genC/src/intr/gn_fileIOLinux.c:
+contains definitions of interface functions pertaining to the ghdv_FileIO struct, on Linux. Uses a preprocessor #if around its contents.
+includes:
+genC/head/intr/gn_fileIOLinux.h.

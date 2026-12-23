@@ -20,11 +20,18 @@
     <ClInclude Include="$(MSBuildThisFileDirectory)head\gnrl\gg_universal.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)head\gnrl\gg_universalLinux.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)head\gnrl\gg_universalWindows.h" />
-    <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_fileIOLinux.h" />
-    <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_fileIOWindows.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_include.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_readTGA.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)head\impl\gm_include.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\intr\gn_fileIOLinux.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\intr\gn_fileIOWindows.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)head\intr\gn_include.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\strc\gs_fileIO.h" />
     <ClInclude Include="$(MSBuildThisFileDirectory)head\strc\gs_include.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)src\hlpr\gh_readTGA.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\intr\gn_fileIOLinux.c" />
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\intr\gn_fileIOWindows.c" />
   </ItemGroup>
 </Project>

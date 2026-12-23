@@ -4,4 +4,5 @@
 
 #define GHDV_CHAR uint8_t
 #define GHDV_FOPEN fopen
+#define GHDV_RESTRICT restrict
 #endif

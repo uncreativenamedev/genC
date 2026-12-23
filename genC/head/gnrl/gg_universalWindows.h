@@ -5,4 +5,5 @@
 
 #define GHDV_CHAR uint16_t
 #define GHDV_FOPEN _wfopen
+#define GHDV_RESTRICT __restrict
 #endif

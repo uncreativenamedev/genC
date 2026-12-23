@@ -44,9 +44,6 @@
     <ClInclude Include="$(MSBuildThisFileDirectory)head\gnrl\gg_universal.h">
       <Filter>Header\General</Filter>
     </ClInclude>
-    <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_fileIOWindows.h">
-      <Filter>Header\Helper</Filter>
-    </ClInclude>
     <ClInclude Include="$(MSBuildThisFileDirectory)head\gnrl\gg_universalWindows.h">
       <Filter>Header\General</Filter>
     </ClInclude>
@@ -55,9 +52,6 @@
     </ClInclude>
     <ClInclude Include="$(MSBuildThisFileDirectory)head\strc\gs_include.h">
       <Filter>Header\Struct</Filter>
-    </ClInclude>
-    <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_fileIOLinux.h">
-      <Filter>Header\Helper</Filter>
     </ClInclude>
     <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_include.h">
       <Filter>Header\Helper</Filter>
@@ -68,5 +62,28 @@
     <ClInclude Include="$(MSBuildThisFileDirectory)head\intr\gn_include.h">
       <Filter>Header\Interface</Filter>
     </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\strc\gs_fileIO.h">
+      <Filter>Header\Struct</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\intr\gn_fileIOWindows.h">
+      <Filter>Header\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\intr\gn_fileIOLinux.h">
+      <Filter>Header\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)head\hlpr\gh_readTGA.h">
+      <Filter>Header\Helper</Filter>
+    </ClInclude>
+    <ClInclude Include="$(MSBuildThisFileDirectory)src\hlpr\gh_readTGA.c">
+      <Filter>Source\Helper</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\intr\gn_fileIOLinux.c">
+      <Filter>Source\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="$(MSBuildThisFileDirectory)src\intr\gn_fileIOWindows.c">
+      <Filter>Source\Interface</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
